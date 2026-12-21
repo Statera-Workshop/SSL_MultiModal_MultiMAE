@@ -1,0 +1,17 @@
+{
+ "name": "ssl_multimae",
+ "group": "SSL_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, probe above random-init",
+ "metric": "seg-probe val mIoU (19 classes)",
+ "value": 0.1403,
+ "chance": 0.1154,
+ "first10_loss": 1.91022,
+ "last10_loss": 1.10036,
+ "gpu_h": 0.018,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-21 15:44",
+ "notes": "MultiMAE (Bachmann et al. 2022): RGB + LiDAR depth, patch 16, 1/4 of all tokens visible (split across modalities by Dirichlet(1)), shared encoder, one cross-attention + one self-attention decoder per modality; RGB normalised pixels, depth (log metres) only on pixels with a LiDAR return. Workshop: depth = sparse projected LiDAR (paper: pseudo labels), no semantic modality; pre-training 4000 steps x 32; probe 1500 steps, 5027 train / 2981 val frames; seed 777"
+}
